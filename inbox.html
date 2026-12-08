@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobina Keshvari | AI & Machine Learning Researcher | IEEE Author</title>
+    <style>
+        /* تنظیمات کلی و فونت */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        :root {
+            --bg-color: #0f172a;
+            --text-color: #e2e8f0;
+            --primary-color: #38bdf8;
+            --secondary-bg: #1e293b;
+            --accent-color: #818cf8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* هدر و منو */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: rgba(15, 23, 42, 0.9);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #334155;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 400;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* بخش معرفی (Hero Section) */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 span {
+            color: var(--primary-color);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+            color: #94a3b8;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background-color: var(--primary-color);
+            color: #0f172a;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: transform 0.3s, background-color 0.3s;
+            display: inline-block;
+            margin: 10px;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px);
+        }
+
+        /* بخش خدمات */
+        .services {
+            padding: 80px 50px;
+            background-color: var(--secondary-bg);
+        }
+
+        .services h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background-color: var(--bg-color);
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        /* بخش ارتباط با من (Contact Section) */
+        .contact {
+            padding: 80px 20px;
+            text-align: center;
+            background-color: var(--bg-color);
+        }
+
+        .contact h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .contact p {
+            margin-bottom: 30px;
+            color: #94a3b8;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* فوتر */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--bg-color);
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 768px) {
+            header { padding: 20px; }
+            .hero h1 { font-size: 2.5rem; }
+            .services, .contact { padding: 50px 20px; }
+            nav a { margin-left: 10px; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- هدر سایت -->
+    <header>
+        <a href="#" class="logo">Mobina.AI</a>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+            <a href="https://github.com/mobinakeshvari1" target="_blank">GitHub</a>
+        </nav>
+    </header>
+
+    <!-- بخش اصلی -->
+    <section class="hero" id="about">
+        <h1>Hi, I'm <span>Mobina</span> 👋</h1>
+        <p>Computer Science Student | IEEE Author | AI Researcher. I specialize in Machine Learning, Data Science, and Neural Networks. Let's build something amazing together.</p>
+        <div>
+            <a href="#services" class="btn">Explore My Services</a>
+            <a href="https://github.com/mobinakeshvari1/IEEE-Hybrid-Framework-Predictive-Analytics" target="_blank" class="btn" style="background-color: transparent; border: 2px solid var(--primary-color); color: var(--primary-color);">View My IEEE Project</a>
+        </div>
+    </section>
+
+    <!-- بخش خدمات -->
+    <section class="services" id="services">
+        <h2>What I Can Do For You</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>🧠 AI & Machine Learning Projects</h3>
+                <p>From data preprocessing to training complex models (like Transformers), I can help you implement your academic or personal ML projects in Python.</p>
+            </div>
+            <div class="card">
+                <h3>📄 Academic Writing & Research</h3>
+                <p>Need help structuring your research paper or implementing the methodology? With my IEEE publication experience, I can guide you.</p>
+            </div>
+            <div class="card">
+                <h3>🎓 University Application Consulting</h3>
+                <p>Guidance on reaching out to professors (Cold Emailing), preparing a strong CV, and navigating scholarship applications like Stipendium Hungaricum.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش ارتباط با من -->
+    <section class="contact" id="contact">
+        <h2>Let's Connect!</h2>
+        <p>Whether you need help with a project, academic guidance, or just want to say hi, feel free to reach out.</p>
+        <div class="social-links">
+            <!-- لینک ایمیل -->
+            <a href="mailto:mobinawork03@gmail.com" class="btn">📧 Email Me</a>
+            <!-- لینک لینکدین (آدرس پروفایلت رو دقیق اینجا بذار) -->
+            <a href="https://www.linkedin.com/in/mobina-keshvari-651691315/" target="_blank" class="btn" style="background-color: #0077b5;">LinkedIn</a>
+        </div>
+    </section>
+
+    <!-- فوتر -->
+    <footer>
+        <p>&copy; 2026 Mobina Keshvari. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
